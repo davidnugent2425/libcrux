@@ -12,5 +12,9 @@ description = "Platform detection crate for libcrux."
 [dependencies]
 libc = "0.2.153"
 
+[[bin]]
+name = "debug"
+path = "src/debug.rs"
+
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(hax)', 'cfg(eurydice)'] }
